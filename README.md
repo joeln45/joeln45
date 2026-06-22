@@ -9,17 +9,17 @@
 <div align="center">
   <a href="https://joel-nirmal.vercel.app"><img src="https://img.shields.io/badge/Portfolio-E0875A?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/joel-nirmal-oommen"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:joelnirmal97@gmail.com"><img src="https://img.shields.io/badge/Email-C2410C?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=joelnirmal97@gmail.com"><img src="https://img.shields.io/badge/Email-C2410C?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=joeln45&style=for-the-badge&color=c2410c&label=Profile+Views" />
 </div>
 
 ## 👋 About me
 
-I'm Joel, a final-year **BSc (Hons) Software Engineering** student at the **University of Stirling**, building across the whole stack from training ML models to shipping the interface people actually use.
+I'm Joel, a **BSc (Hons) Software Engineering** graduate from the **University of Stirling**, building across the whole stack from training ML models to shipping the interface people actually use.
 
 - 🧠 My honours dissertation is a **semantic search & classification engine for news**, built on TF-IDF, scikit-learn, and Hugging Face Transformers
 - 💼 Two internships across **corporate IT** and **autonomous robotics**
-- 🌍 Based in Ajman, UAE - open to roles in **machine learning, AI, and fintech**
+- 🌍 Based in Ajman, UAE — open to roles in **machine learning, AI, and fintech**
 - 🔗 See the work at **[joel-nirmal.vercel.app](https://joel-nirmal.vercel.app)**
 
 ## 🛠️ Tech stack
