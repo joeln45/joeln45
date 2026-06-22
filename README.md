@@ -19,7 +19,7 @@ I'm Joel, a **BSc (Hons) Software Engineering** graduate from the **University o
 
 - 🧠 My honours dissertation is a **semantic search & classification engine for news**, built on TF-IDF, scikit-learn, and Hugging Face Transformers
 - 💼 Two internships across **corporate IT** and **autonomous robotics**
-- 🌍 Based in Ajman, UAE — open to roles in **machine learning, AI, and fintech**
+- 🌍 Based in Ajman, UAE - open to roles in **machine learning, AI, and fintech**
 - 🔗 See the work at **[joel-nirmal.vercel.app](https://joel-nirmal.vercel.app)**
 
 ## 🛠️ Tech stack
